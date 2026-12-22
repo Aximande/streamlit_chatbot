@@ -104,7 +104,7 @@ validators==0.22.0
 watchdog==3.0.0
 wcwidth==0.2.13
 yarl==1.9.4
-zipp==3.17.0
+zipp==3.19.1
 langchain_community==0.0.16
 langchain_core==0.1.17
 langchain_openai==0.0.5
